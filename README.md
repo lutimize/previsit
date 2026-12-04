@@ -41,6 +41,7 @@ npm start            # http://127.0.0.1:5181/
 npm test             # unit tests for the forecast and the import check
 npm run contrast     # contrast of every colour pair, three themes
 npm run check        # headless walk-through, keyboard checks, axe-core, 375/320 px, screenshots in shots/
+node scripts/demo.mjs video   # records the silent demo video and gallery images (headless)
 ```
 
 `npm run check` uses a local Chromium headless shell; pass its path as the second argument or in `CHROME` if it is somewhere else.
