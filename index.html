@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Previsit: a sensory forecast for unfamiliar places</title>
+  <meta name="description" content="Plan a visit to an unfamiliar place around your senses. Previsit shows which steps may be too much for you, suggests what could help, and makes cards you can show to staff. No account, nothing leaves your device.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-in">
+      <button class="brand" type="button" data-action="go" data-view="home" aria-label="Previsit, home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 18c3-6 13-6 16 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="18" r="3" fill="currentColor"/></svg>
+        <span>Previsit</span>
+      </button>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><button type="button" data-action="go" data-view="senses">My senses</button></li>
+          <li><button type="button" data-action="go" data-view="plan">Plan</button></li>
+          <li><button type="button" data-action="go" data-view="cards">Cards</button></li>
+          <li><button type="button" data-action="go" data-view="go">Go mode</button></li>
+        </ul>
+      </nav>
+      <button class="ghost display-btn" type="button" data-action="open-display" aria-haspopup="dialog">Display</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"><noscript><p class="wrap">Previsit needs JavaScript to run. Everything happens on your device; nothing is sent anywhere.</p></noscript></main>
+
+  <div id="status" class="sr-only" role="status" aria-live="polite"></div>
+
+  <dialog id="display" aria-labelledby="display-title">
+    <form method="dialog" class="dialog-in">
+      <h2 id="display-title">Display</h2>
+      <p class="muted">These settings are remembered on this device.</p>
+      <div id="display-fields"></div>
+      <div class="row end"><button class="primary" value="close">Done</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="show" class="show" aria-labelledby="show-title">
+    <div class="show-in">
+      <p class="show-kicker" id="show-title">Card</p>
+      <div class="show-text" id="show-text"></div>
+      <div class="show-bar">
+        <button type="button" class="ghost big" data-action="speak" id="speak-btn">Read aloud</button>
+        <button type="button" class="primary big" data-action="close-show">Close</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

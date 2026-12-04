@@ -1,0 +1,19 @@
+{
+  "name": "previsit",
+  "version": "1.0.0",
+  "description": "Previsit: a sensory forecast for unfamiliar places, with cards you can show instead of explaining. Static, no account, nothing leaves the device.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.mjs 5181",
+    "test": "node --test test/logic.test.js",
+    "contrast": "node scripts/contrast.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright-core": "1.64.1"
+  }
+}
